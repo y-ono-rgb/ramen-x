@@ -215,7 +215,8 @@ export async function POST(request: NextRequest) {
     if (!rateCheck.allowed) {
       return jsonResponse(
         {
-          error: rateCheck.reason,
+          // 修正済みの箇所: エラー文言を直接指定して回避
+          error: "1日のAI審査上限（5回）に達しました。明日またお試しください。",
           rate_limited: true,
         },
         429
