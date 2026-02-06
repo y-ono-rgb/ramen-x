@@ -1,0 +1,131 @@
+.main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  border-radius: 20px;
+  padding: 40px 32px;
+  margin-bottom: 24px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  font-size: 120px;
+  opacity: 0.15;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: 36px;
+  letter-spacing: 3px;
+  position: relative;
+}
+
+.heroText {
+  font-size: 16px;
+  opacity: 0.9;
+  margin: 8px 0 24px;
+  line-height: 1.7;
+  max-width: 380px;
+  position: relative;
+}
+
+.heroCta {
+  background: #fff;
+  color: var(--primary);
+  border: none;
+  border-radius: 14px;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  position: relative;
+  transition: transform 0.15s;
+  font-family: var(--font-body);
+}
+
+.heroCta:hover {
+  transform: scale(1.03);
+}
+
+/* Timeline header */
+.timelineHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 0 4px;
+}
+
+.timelineBar {
+  width: 4px;
+  height: 24px;
+  background: linear-gradient(180deg, var(--primary), var(--accent));
+  border-radius: 2px;
+}
+
+.timelineTitle {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.timelineLine {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.timelineCount {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Post list */
+.postList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Loader */
+.loader {
+  text-align: center;
+  padding: 60px 0;
+  color: var(--text-muted);
+}
+
+.loaderSpinner {
+  font-size: 40px;
+  animation: spin 1.5s linear infinite;
+  margin-bottom: 12px;
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.emptyIcon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  opacity: 0.4;
+}
+
+.emptyText {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
